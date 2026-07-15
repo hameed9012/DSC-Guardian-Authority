@@ -1,0 +1,100 @@
+<h2>DeadScope — pick a color direction</h2>
+<p class="subtitle">This sets the tone for the whole site. Each card shows background / accent / text with a mini hero. Click the one that feels most "DeadScope" — or tell me to mix them.</p>
+
+<div class="cards" data-multiselect>
+
+  <div class="card" data-choice="tactical-red" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0a0a0b;padding:0;overflow:hidden">
+      <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:22px;background:radial-gradient(circle at 70% 20%, rgba(220,38,38,0.18), transparent 60%)">
+        <div style="font-size:10px;letter-spacing:3px;color:#dc2626;font-family:monospace;margin-bottom:8px">DEADSCOPE&nbsp;CORPORATION</div>
+        <div style="font-size:26px;font-weight:800;color:#f5f5f5;line-height:1.05">We handle<br><span style="color:#dc2626">what others can't.</span></div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <span style="background:#dc2626;color:#0a0a0b;font-size:10px;padding:6px 12px;border-radius:3px;font-weight:700">GET PROTECTION</span>
+          <span style="border:1px solid #333;color:#aaa;font-size:10px;padding:6px 12px;border-radius:3px">SERVICES</span>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:6px">
+          <span style="width:34px;height:14px;background:#0a0a0b;border:1px solid #222;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#151515;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#dc2626;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#f5f5f5;border-radius:2px"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A · Tactical Red</h3>
+      <p>Blood-red on near-black. Aggressive, mafia-adjacent, matches your internal portal. High threat energy.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="scope-amber" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0b0a08;padding:0;overflow:hidden">
+      <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:22px;background:radial-gradient(circle at 70% 20%, rgba(245,158,11,0.16), transparent 60%)">
+        <div style="font-size:10px;letter-spacing:3px;color:#f59e0b;font-family:monospace;margin-bottom:8px">DEADSCOPE&nbsp;CORPORATION</div>
+        <div style="font-size:26px;font-weight:800;color:#f5f0e6;line-height:1.05">Eyes on.<br><span style="color:#f59e0b">Always.</span></div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <span style="background:#f59e0b;color:#0b0a08;font-size:10px;padding:6px 12px;border-radius:3px;font-weight:700">GET PROTECTION</span>
+          <span style="border:1px solid #3a3320;color:#b8a878;font-size:10px;padding:6px 12px;border-radius:3px">SERVICES</span>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:6px">
+          <span style="width:34px;height:14px;background:#0b0a08;border:1px solid #262015;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#171410;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#f59e0b;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#f5f0e6;border-radius:2px"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B · Scope Amber</h3>
+      <p>Optics/HUD amber on warm black — like a rifle scope reticle. Military, precise, "we're watching." Less mafia, more spec-ops.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="cold-steel" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#0c0d0f;padding:0;overflow:hidden">
+      <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:22px;background:radial-gradient(circle at 70% 20%, rgba(148,163,184,0.14), transparent 60%)">
+        <div style="font-size:10px;letter-spacing:3px;color:#94a3b8;font-family:monospace;margin-bottom:8px">DEADSCOPE&nbsp;CORPORATION</div>
+        <div style="font-size:26px;font-weight:800;color:#f1f5f9;line-height:1.05">Security,<br><span style="color:#cbd5e1">without compromise.</span></div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <span style="background:#e2e8f0;color:#0c0d0f;font-size:10px;padding:6px 12px;border-radius:3px;font-weight:700">GET PROTECTION</span>
+          <span style="border:1px solid #2a3038;color:#94a3b8;font-size:10px;padding:6px 12px;border-radius:3px">SERVICES</span>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:6px">
+          <span style="width:34px;height:14px;background:#0c0d0f;border:1px solid #23272e;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#161a1f;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#94a3b8;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#f1f5f9;border-radius:2px"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C · Cold Steel</h3>
+      <p>Desaturated steel-grey + white on blue-black, minimal accent. Reads as a real, expensive corporate security firm. Restrained, premium.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="mono-crosshair" onclick="toggleSelect(this)">
+    <div class="card-image" style="background:#000;padding:0;overflow:hidden">
+      <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:22px">
+        <div style="font-size:10px;letter-spacing:3px;color:#666;font-family:monospace;margin-bottom:8px">DEADSCOPE&nbsp;CORPORATION</div>
+        <div style="font-size:26px;font-weight:800;color:#fff;line-height:1.05">DSC.<br><span style="-webkit-text-stroke:1px #fff;-webkit-text-fill-color:transparent">Off the record.</span></div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <span style="background:#fff;color:#000;font-size:10px;padding:6px 12px;border-radius:3px;font-weight:700">GET PROTECTION</span>
+          <span style="border:1px solid #333;color:#888;font-size:10px;padding:6px 12px;border-radius:3px">SERVICES</span>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:6px">
+          <span style="width:34px;height:14px;background:#000;border:1px solid #222;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#111;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#666;border-radius:2px"></span>
+          <span style="width:34px;height:14px;background:#fff;border-radius:2px"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>D · Mono Crosshair</h3>
+      <p>Pure black & white, matches the logo exactly, one tiny accent used sparingly. Coldest, most "clandestine." Closest to the current template's monochrome bones.</p>
+    </div>
+  </div>
+
+</div>
+
+<p class="subtitle" style="margin-top:24px">You can multi-select (e.g. "red accent but the steel restraint"). My lean: <strong>A (Tactical Red)</strong> for brand continuity with your portal + the logo, with the discipline of C so it doesn't look like a gamer clan. But this is your call.</p>
