@@ -11,7 +11,7 @@ export const LINKS = {
   parp: "https://discord.gg/parp",
   contactForm:
     "https://docs.google.com/forms/d/1j3KSEKmmF_XJGMDWuZYM-N2c8VOsb_PvktzQ9nrjPYU/viewform",
-  securityRequestForm:
-    "https://docs.google.com/forms/d/1zZ7AL0BqU_8bhzhVvJhtsxiz_26Ybm3UbrdXew5wenw/viewform",
+  // Native on-site form (writes straight to the orders table) — replaced the Google Form.
+  securityRequestForm: "/request",
   sunsetCredit: "https://devforum.roblox.com/t/morning-sunset-showcase/606407",
 } as const;

@@ -58,7 +58,7 @@ export function CtaSection() {
                 </h2>
 
                 <p className="text-xl text-muted-foreground mb-12 leading-relaxed max-w-xl">
-                  Tell us what you need protected. Guardian Authority reads the ground, prices the
+                  Tell us what you need protected. Trident Security reads the ground, prices the
                   contract, and has operators moving before the day is out.
                 </p>
 
@@ -94,7 +94,7 @@ export function CtaSection() {
               <div className="hidden lg:flex items-end justify-center w-[600px] h-[650px] -mr-16">
                 <img
                   src="/images/Intimating.png"
-                  alt="Guardian Authority detail standing by at night"
+                  alt="Trident Security detail standing by at night"
                   className="w-full h-full object-cover object-center"
                 />
               </div>

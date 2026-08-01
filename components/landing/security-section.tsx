@@ -84,7 +84,7 @@ export function SecuritySection() {
             isVisible ? "opacity-100" : "opacity-0"
           }`}>
             <p className="text-xl text-muted-foreground leading-relaxed max-w-2xl">
-              Privacy isn&rsquo;t a feature &mdash; it&rsquo;s the whole job. What happens on a Guardian Authority contract stays off the record, kept to those who need to know.
+              Privacy isn&rsquo;t a feature &mdash; it&rsquo;s the whole job. What happens on a Trident Security contract stays off the record, kept to those who need to know.
             </p>
           </div>
         </div>

@@ -47,13 +47,10 @@ export function Navigation() {
         >
           {/* Logo */}
           <a href="#" className="flex items-center gap-2.5 group">
-            <img
-              src="/images/GuardianAuthority.png"
-              alt="Guardian Authority"
-              className={`rounded-md object-cover transition-all duration-500 ${isScrolled ? "w-7 h-7" : "w-9 h-9"}`}
-            />
-            <span className={`font-display tracking-tight whitespace-nowrap transition-all duration-500 ${isScrolled ? "text-lg xl:text-xl text-foreground" : "text-xl xl:text-2xl text-white"}`}>GUARDIAN AUTHORITY</span>
-            <span className={`font-mono transition-all duration-500 ${isScrolled ? "text-[10px] mt-0.5 text-[#f59e0b]" : "text-xs mt-1 text-[#f59e0b]/80"}`}>GA.</span>
+            {/* TODO: drop in the Trident Security crest here once it exists.
+                The old Guardian Authority crest was removed — it showed the wrong company name. */}
+            <span className={`font-display tracking-tight whitespace-nowrap transition-all duration-500 ${isScrolled ? "text-lg xl:text-xl text-foreground" : "text-xl xl:text-2xl text-white"}`}>TRIDENT SECURITY</span>
+            <span className={`font-mono transition-all duration-500 ${isScrolled ? "text-[10px] mt-0.5 text-[#f59e0b]" : "text-xs mt-1 text-[#f59e0b]/80"}`}>TS.</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -72,7 +69,7 @@ export function Navigation() {
 
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-4 shrink-0">
-            <a href="#" className={`transition-all duration-500 ${isScrolled ? "text-xs text-foreground/70 hover:text-foreground" : "text-sm text-white/70 hover:text-white"}`}>
+            <a href="/portal" className={`transition-all duration-500 ${isScrolled ? "text-xs text-foreground/70 hover:text-foreground" : "text-sm text-white/70 hover:text-white"}`}>
               Portal
             </a>
             <Button
@@ -140,11 +137,12 @@ export function Navigation() {
           style={{ transitionDelay: isMobileMenuOpen ? "300ms" : "0ms" }}
           >
             <Button
+              asChild
               variant="outline"
               className="flex-1 rounded-full h-14 text-base"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              Portal
+              <a href="/portal">Portal</a>
             </Button>
             <Button
               asChild

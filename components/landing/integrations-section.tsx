@@ -134,7 +134,7 @@ export function IntegrationsSection() {
         <p className={`mt-8 text-xl text-muted-foreground leading-relaxed max-w-lg mx-auto transition-all duration-1000 delay-100 ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}>
-          The fastest-growing Civ-Op in Pennsylvania State Roleplay. Wherever the contract takes us, Guardian Authority shows up ready across every line of work.
+          The fastest-growing Civ-Op in Pennsylvania State Roleplay. Wherever the contract takes us, Trident Security shows up ready across every line of work.
         </p>
       </div>
 

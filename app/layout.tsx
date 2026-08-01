@@ -21,9 +21,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Guardian Authority — Private Security & Protective Services',
+  title: 'Trident Security — Private Security & Protective Services',
   description: 'Tactical private security, investigation, supply protection, and financial services. Discreet, professional, always eyes-on. A DeadScope Corporation company, operating inside PARP™.',
-  generator: 'Guardian Authority',
+  generator: 'Trident Security',
 }
 
 export default function RootLayout({

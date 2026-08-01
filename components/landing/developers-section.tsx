@@ -24,7 +24,7 @@ const features = [
 
 export function DevelopersSection() {
   const [isVisible, setIsVisible] = useState(false);
-  const sectionRef = useRef<HTMLSection>(null);
+  const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -85,7 +85,7 @@ export function DevelopersSection() {
           }`}
         >
           <p className="text-xl text-muted-foreground mb-8 leading-relaxed max-w-md">
-            Guardian Authority is always recruiting. The process is elite, the standard is high,
+            Trident Security is always recruiting. The process is elite, the standard is high,
             and a place on the roster is earned. Think you have what it takes?
           </p>
           <a
@@ -94,7 +94,7 @@ export function DevelopersSection() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 mb-12 text-sm font-mono text-[#f59e0b] hover:gap-3 transition-all"
           >
-            Apply to Guardian Authority
+            Apply to Trident Security
             <span>&rarr;</span>
           </a>
           <div className="grid grid-cols-2 gap-6">

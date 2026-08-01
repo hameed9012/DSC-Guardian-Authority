@@ -1,49 +1,42 @@
-# Guardian Authority — Site Changelog
+# Trident Security — Update (July 2026)
 
-## v0.2 — the lights come on
+It's been a while since the last one, and a lot has changed — so this is everything at once instead of a pile of little updates.
 
-the storefront stops being a mockup. real faces, real vehicles, real links.
+## First: the name
 
-- **the company's own imagery is in.** the operators, the armored detail, the fleet at night, the rooftop overwatch, the meeting room, the deal on the corner — all shot in-house, all placed. the crest sits in the header now.
-- **every button goes somewhere.** Request Protection and every "Request a quote" open the security intake form. Talk to us opens contact. Apply and the Discord links land in our server, PARP™ in theirs.
-- **the footer is wired end to end** — Services, Company, Get in touch, and Community, every link pointed at a real destination instead of the top of the page.
-- **credits filed** — the sunset in the footer is by **mvdrer**, from the Roblox Developer Forum, linked in place.
+Guardian Authority is now **Trident Security**. Same company, same people, same DeadScope Corporation behind it — just a new name on the door. Everything else carries over.
 
-still owed: the Personnel Portal (callsign access) and a hero film of our own — the current reel is a placeholder until the cameras are done rolling.
+## The storefront is finished
 
----
+When the site first went up, half of it was placeholder. That's done now.
 
-## v0.1 — the doors open
+- **Real imagery, all of it ours** — the operators, the armored detail, the fleet at night, the rooftop overwatch, the meeting room, the deal on the corner. Shot in-house. The crest's in the header where it belongs.
+- **Every button actually goes somewhere** now — Request Protection, the quote buttons, Talk to us, Apply, and the Discord and PARP™ links.
+- Credit where it's due: the sunset in the footer is by mvdrer, from the Roblox Developer Forum.
 
-the security arm gets a public face. Guardian Authority — the protective-services branch of DeadScope Corporation — now has a storefront the outside world can walk up to, read, and hire from. this is the first cut: the whole thing, top to bottom, in the company's voice.
+## Requesting protection, done properly
 
-### the look — "Scope Amber"
-warm charcoal, with amber running through it — the color of a scope reticle at dusk. it's on the buttons, the step markers, the status lights, the checkmarks, and the word that cycles in the headline. restrained everywhere else, so the page reads like a firm and not a flyer.
+The big one. Hiring us used to send you off to a Google form — and, well, someone pasted in the *edit* links, so nobody could actually fill them out. We fixed that by getting rid of Google forms entirely.
 
-### what the site says
-- **hero** — *"Eyes on. Always \_\_\_"* — watching, ready, precise, ahead. underneath it: a DeadScope Corporation company, operating inside PARP™. contracts closed, eyes on the ground, response time.
-- **services** — the four disciplines we actually sell: Private Security, Investigation, Supply Protection, Financial Services.
-- **process** — Request → Assess → Deploy. how a job travels from "someone asked" to "closed on the books." you tell us who, what, when, and the threat level; High Command prices it and assigns the detail; the team moves.
-- **divisions** — SEU, Field Medics, Technicians, Protective. four units, one High Command, cross-trained.
-- **by the numbers** — a live board: contracts fulfilled, clients retained, response time.
-- **presence** — *Operating inside PARP™.* every line of work we cover, twelve of them, each marked with the crosshair.
-- **discretion** — the part that matters. zero leaks, ever. NDA-bound, need-to-know, off the record. privacy isn't a feature here, it's the whole job.
-- **careers** — *Join the corporation.* the perks are real: tactical teamwork, room to run advanced field medic, strict High Command, and passive RP you won't find elsewhere. an Apply link is in place.
-- **client word** — what clients said, names kept off it.
-- **protection tiers** — Levels 1–3 on the page with live pricing. Levels 4 and 5 quoted on request.
-- **footer** — the wordmark, PARP™, a Personnel Portal column, and "All units operational."
+Request Protection now opens a form **on our own site**. Roblox name, what you need, the level, budget, date, time — hit submit and it lands on our books right away with an order number. No account, no Discord, no waiting on an inbox. Our HeadBoss reviews every request personally.
 
-### pricing, on the record
-- **Level 1** — suits & pistols — **$100/hr**
-- **Level 2** — full uniform & rifles — **$250/hr**
-- **Level 3** — uniforms, technicians & armored cars — **$475/hr**
-- **Level 4** (SEU division) and **Level 5** (customized) — quoted on request via the intake form.
+## For members: the Personnel Portal
 
-other lines of work, priced on the form: **investigation** ($2,500 per investigation, $14,000 to capture), **supply protection** ($350/hr plus $200 per employee), and **financial services** (25% interest per two months).
+That "Personnel Portal" link that went nowhere? It's live. Sign in with your **callsign and an access code** (grab yours from the bot) and you get:
 
-### credits
-sunset imagery by **mvdrer**, via the Roblox Developer Forum. credited in the footer.
+- the full **roster**, by rank
+- the **operations log** — every shipment run
+- **the books** — High Command only
+- your own **identity packet**
 
-### heads up
-- the **Personnel Portal** is a dead link for now — callsign access is the next piece of work.
-- some imagery is still standing in until the real captures land.
+## For members: the bot
+
+There's a bot running the back office now. It:
+
+- hands out **callsigns** and keeps the roster straight — one command files someone, sets their name and role, and gives them their number
+- **logs shipments** — animal, weapon, supply — to the right channel
+- runs the **order pipeline** — a job goes from request to claimed to paid, and the earnings post to the books on their own
+- keeps **the books**, both of them
+- speaks for the company when it needs to, and pings the room when something's moving
+
+That's the update. More on the way.

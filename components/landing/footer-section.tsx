@@ -23,6 +23,7 @@ const footerLinks: Record<string, FooterLink[]> = {
     { name: "Request Protection", href: LINKS.securityRequestForm, external: true },
     { name: "Contact us", href: LINKS.contactForm, external: true },
     { name: "Apply", href: LINKS.discord, external: true },
+    { name: "Personnel Portal", href: "/portal" },
   ],
   Community: [
     { name: "Discord", href: LINKS.discord, external: true },
@@ -117,8 +118,8 @@ export function FooterSection() {
             {/* Brand Column */}
             <div className="col-span-2">
               <a href="#" className="inline-flex items-center gap-2 mb-6">
-                <span className="text-2xl font-display text-white">GUARDIAN AUTHORITY</span>
-                <span className="text-xs text-[#f59e0b]/80 font-mono">GA.</span>
+                <span className="text-2xl font-display text-white">TRIDENT SECURITY</span>
+                <span className="text-xs text-[#f59e0b]/80 font-mono">TS.</span>
               </a>
 
               <p className="text-white/50 leading-relaxed mb-8 max-w-xs text-sm">
@@ -176,7 +177,7 @@ export function FooterSection() {
         <div className="py-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex flex-col gap-1">
             <p className="text-sm text-white/30">
-              &copy; 2026 Guardian Authority &mdash; a DeadScope Corporation company. All rights reserved.
+              &copy; 2026 Trident Security &mdash; a DeadScope Corporation company. All rights reserved.
             </p>
             <p className="text-xs text-white/20">
               Sunset imagery by{" "}

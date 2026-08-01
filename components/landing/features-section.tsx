@@ -174,7 +174,7 @@ export function FeaturesSection() {
               <p className={`text-xl text-muted-foreground leading-relaxed transition-all duration-1000 delay-200 ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
               }`}>
-                Four disciplines, one standard. Whatever the contract, Guardian Authority plans it, reads the threat, and closes it out clean.
+                Four disciplines, one standard. Whatever the contract, Trident Security plans it, reads the threat, and closes it out clean.
               </p>
             </div>
           </div>

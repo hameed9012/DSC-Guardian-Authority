@@ -72,7 +72,7 @@ export function InfrastructureSection() {
               <p className={`mt-8 text-xl text-muted-foreground leading-relaxed max-w-lg transition-all duration-1000 delay-100 ${
                 isVisible ? "opacity-100" : "opacity-0"
               }`}>
-                Guardian Authority runs as specialized divisions &mdash; tactical, medical, and technical &mdash;
+                Trident Security runs as specialized divisions &mdash; tactical, medical, and technical &mdash;
                 each cross-trained and ready to move on command.
               </p>
             </div>

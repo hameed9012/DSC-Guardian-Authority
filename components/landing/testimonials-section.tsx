@@ -12,7 +12,7 @@ const testimonials = [
     metric: { value: "0", label: "Losses in transit" },
   },
   {
-    quote: "When things got hot, Guardian Authority had eyes on before I'd even finished the call.",
+    quote: "When things got hot, Trident Security had eyes on before I'd even finished the call.",
     author: "M. Soto",
     role: "Business Owner",
     company: "Northside",
